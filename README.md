@@ -12,3 +12,5 @@ Common edits:
 - Colors: the variables at the top of `style.css` (the favicon color is set in `index.html`).
 - New project: copy an `<li>` in the Work list and update its number.
 - LinkedIn link: uncomment it in the Contact section of `index.html`.
+
+`personal/index.html` sends visitors from the old `/personal/` address to the root address. It works after this repository has the name `diego2diego30.github.io`.
